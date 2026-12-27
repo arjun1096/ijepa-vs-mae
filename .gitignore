@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+
+# Downloaded photos and annotations (scripts/01_get_data.py)
+/data/
+
+# Saved features (scripts/03_extract_features.py)
+/features/
+
+# Model weights, in case any are ever saved here
+*.safetensors
+*.bin
+*.h5
+*.pt
+
+# The I-JEPA paper; the README links to it instead
+/IJEPA.pdf
+
+# Python and editor leftovers
+__pycache__/
+*.pyc
+.vscode/
+.claude/
